@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Network Automation</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1d2731;
+}
+
+header {
+    background: #0B3C5D;
+    color: white;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background: linear-gradient(to right, #0B3C5D, #1D2731);
+    color: white;
+    text-align: center;
+    padding: 120px 10%;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #00C2CB;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+section {
+    padding: 80px 10%;
+    background: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #0B3C5D;
+}
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.feature {
+    width: 30%;
+    background: #f4f6f9;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.contact {
+    background: #1D2731;
+    color: white;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+footer {
+    background: #0B3C5D;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 900px) {
+    .feature {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AI Network Automation</h1>
+<nav>
+<a href="#about">회사소개</a>
+<a href="#solution">솔루션</a>
+<a href="#contact">문의</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>AI 기반 네트워크 자동화 플랫폼</h2>
+<p>Predict · Automate · Recover</p>
+<button class="btn" onclick="document.getElementById('contact').scrollIntoView()">문의하기</button>
+</section>
+
+<section id="about">
+<h2 class="section-title">회사 소개</h2>
+<p style="text-align:center; max-width:800px; margin:auto;">
+Deep Learning 기반 AI 기술을 활용하여 네트워크 장애를 예측하고
+자동 복구하는 차세대 네트워크 자동화 전문 기업입니다.
+</p>
+</section>
+
+<section id="solution" style="background:#f4f6f9;">
+<h2 class="section-title">핵심 솔루션</h2>
+<div class="features">
+<div class="feature">
+<h3>상황 인지</h3>
+<p>AI 기반 트래픽 패턴 분석</p>
+</div>
+<div class="feature">
+<h3>자동 조치</h3>
+<p>원클릭 및 자동화 실행</p>
+</div>
+<div class="feature">
+<h3>장애 복구</h3>
+<p>학습 기반 최적 복구 시나리오</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title" style="color:white;">문의하기</h2>
+
+<!-- Formspree 예시 (무료 외부 폼 서비스) -->
+<form action="https://formspree.io/f/your-form-id" method="POST">
+<input type="text" name="company" placeholder="회사명" required>
+<input type="email" name="email" placeholder="이메일" required>
+<textarea name="message" rows="5" placeholder="문의 내용" required></textarea>
+<button class="btn" type="submit">전송</button>
+</form>
+
+</section>
+
+<footer>
+© 2026 AI Network Automation. All rights reserved.
+</footer>
+
+</body>
+</html>
